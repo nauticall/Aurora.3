@@ -135,6 +135,11 @@
 	apply_colour = TRUE
 	icon_has_variants = TRUE
 
+/obj/item/stack/material/lead/ten/Initialize()
+	. = ..()
+	amount = 10
+	update_icon()
+
 /obj/item/stack/material/lead/full/Initialize()
 	. = ..()
 	amount = max_amount
@@ -179,6 +184,11 @@
 	default_type = MATERIAL_URANIUM
 	icon_has_variants = TRUE
 
+/obj/item/stack/material/uranium/ten/Initialize()
+	. = ..()
+	amount = 10
+	update_icon()
+
 /obj/item/stack/material/uranium/full/Initialize()
 	. = ..()
 	amount = max_amount
@@ -189,6 +199,11 @@
 	icon_state = "sheet-phoron"
 	default_type = MATERIAL_PHORON
 	icon_has_variants = TRUE
+
+/obj/item/stack/material/phoron/ten/Initialize()
+	. = ..()
+	amount = 10
+	update_icon()
 
 /obj/item/stack/material/phoron/full/Initialize()
 	. = ..()
@@ -318,6 +333,11 @@
 
 /obj/item/stack/material/plasteel/Destroy()
 	return ..()
+
+/obj/item/stack/material/plasteel/ten/Initialize()
+	. = ..()
+	amount = 10
+	update_icon()
 
 /obj/item/stack/material/plasteel/full/Initialize()
 	. = ..()
