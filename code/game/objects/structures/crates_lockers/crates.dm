@@ -560,6 +560,7 @@
 	new /obj/item/stack/material/plastic/full(src)
 	new /obj/item/stack/material/plasteel/ten(src)
 	new /obj/item/stack/material/phoron/ten(src)
+	new /obj/item/stack/material/phoron/ten(src)
 	new /obj/item/stack/material/plasteel/ten(src)
 	new /obj/item/stack/material/uranium/ten(src)
 	new /obj/item/stack/material/lead/ten(src)
